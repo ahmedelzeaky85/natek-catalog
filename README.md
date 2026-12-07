@@ -1,1 +1,1 @@
-Signed Natek course catalog. catalog.json is the exact signed payload; catalog.sig is its ECDSA P-256 signature (base64, p1363). Revision 2026-12-07T09:40:52+00:00, md5 d25b5d604c594950341f079fd4250d1d. Rewritten on every publish.
+Signed Natek course catalog. catalog.json is the exact signed payload; catalog.sig is its ECDSA P-256 signature (base64, p1363). Revision 2026-12-07T15:24:38+00:00, md5 6d95a4f53b4a316148c09c9de96a08ec. Rewritten on every publish.
